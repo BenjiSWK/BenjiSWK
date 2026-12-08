@@ -87,9 +87,7 @@ I enjoy building statistical and machine learning models that are reliable and e
 
 | Project | Description | Stack |
 |---|---|---|
-| [PROJECT_NAME](https://github.com/OWNER/REPO) | *Contributor.* SHORT DESCRIPTION OF THE PROJECT AND OF WHAT YOU DID | Python · ... |
-| [PROJECT_NAME](https://github.com/YOUR_USERNAME/REPO) | SHORT DESCRIPTION | Python · scikit-learn |
-| [PROJECT_NAME](https://github.com/YOUR_USERNAME/REPO) | SHORT DESCRIPTION | R |
+| [Decision Trees & Bagging in C++](https://github.com/Narcisse-sudo/Binary-Tree-C-) | *Team project, contributor.* From-scratch decision trees for classification and regression (Gini index for qualitative variables, variance reduction for quantitative ones), bagging of bootstrapped trees and Graphviz export of the trees | C++ |
 
 ---
 
